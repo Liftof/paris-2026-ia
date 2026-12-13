@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 
 export default function SiteFooter() {
@@ -10,14 +11,15 @@ export default function SiteFooter() {
           <Link href="/faq" className="text-xs text-ink-3 hover:text-ink transition-colors">FAQ</Link>
           <Link href="/a-propos" className="text-xs text-ink-3 hover:text-ink transition-colors">À propos</Link>
         </div>
-        <p className="text-xs text-ink-3 text-center leading-relaxed">
-          Un projet de{' '}
-          <a href="https://x.com/pierbapt" target="_blank" rel="noopener noreferrer" className="font-semibold text-ink hover:text-accent transition-colors">
-            Pierre-Baptiste Borges
+        <p className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 text-xs text-ink-2 text-center leading-relaxed">
+          <a href="https://piboum.com/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 min-h-7 hover:underline underline-offset-4">
+            <Image src="/piboum.svg" width={18} height={18} alt="" unoptimized />
+            <span>Un projet porté par <strong className="font-bold text-ink">PIBOUM</strong></span>
           </a>
-          {' '}&middot;{' '}
-          <a href="https://x.com/pierbapt" target="_blank" rel="noopener noreferrer" className="text-ink-3 hover:text-accent transition-colors">
-            @pierbapt
+          <span className="hidden sm:inline" aria-hidden="true">&middot;</span>
+          <a href="https://x.com/pierbapt" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 min-h-7 hover:underline underline-offset-4">
+            <span className="font-semibold text-ink">Pierre-Baptiste Borges</span>
+            <span>@pierbapt</span>
           </a>
         </p>
         <p className="text-xs text-ink-4 text-center mt-2">
